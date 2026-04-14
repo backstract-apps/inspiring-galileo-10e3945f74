@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-ee2148f5e01645559d1212d69620ac09-deployment-ab34fd78-0778-44e6-9d51-7bebc88ee9b4
+  namespace: apps-prod
+data:
+    AUTH_P_EXISTING_DB: "true"
+    AUTH_P_TABLE_NAME: "users"
+    AUTH_P_TABLE_OPTION: ""
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "mKkrd99a2CGX4TvngkQBHKYKAX_FD-Eomuh2ZNEgi78="
+    AUTH_P_TOKEN_EXPIRY: "86400"
+    AUTH_P_ENABLED_METHODS: "PASS,SSO_GOOGLE"

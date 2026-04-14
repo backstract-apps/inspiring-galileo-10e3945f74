@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: inspiring-galileo-10e3945f74-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: inspiring-galileo-10e3945f74
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
